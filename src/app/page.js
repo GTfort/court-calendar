@@ -1,6 +1,7 @@
 // pages/index.jsx
 import React from "react";
 import Nav from "@components/Nav";
+import Link from "next/link";
 
 const Homepage = () => {
   const features = [
@@ -128,9 +129,11 @@ const Homepage = () => {
             waste time commuting to adjourned courts.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
-            <button className="bg-court-base hover:bg-court-dark text-white font-bold rounded-full px-8 py-3 transition-colors duration-300">
-              Get Started Today
-            </button>
+            <Link href={"/login"}>
+              <button className="bg-court-base hover:bg-court-dark text-white font-bold rounded-full px-8 py-3 transition-colors duration-300">
+                Get Started Today
+              </button>
+            </Link>
             <a
               href="#"
               className="text-court-light hover:text-white hover:underline transition-colors"
